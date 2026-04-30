@@ -288,7 +288,7 @@ def device_status_api():
 
 @app.route("/")
 def index():
-    return app.send_static_file("index.html")
+    return app.send_static_file("public/index.html")
 
 if __name__ == "__main__":
     socketio.run(app, host="0.0.0.0", port=5001
